@@ -1,13 +1,1 @@
-echo "Hello I am [INSERT YOUR NAME HERE] and this is a test commit for this repository"
- >> info.txt
-git init
-git add info.txt
-git commit -m "test"
-git branch -M main
-git remote add origin https://github.com/KingCamrin/first_repo.git
-
-
-
-
-
 Hello I am Camrin Davis and this is a test commit repository
